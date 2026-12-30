@@ -38,11 +38,10 @@ public class Servidor {
 
                 System.out.println("Bytes enviados: " + totalBytes);
 
-                // INDICO QUE HE TERMINADO DE ENVIAR DATOS
-                clienteConectado.close();
-
             }
 
+            // Se han terminado de enviar datos
+            // Cierro el flujo de salida para indicar al cliente que no hay más datos
             clienteConectado.close();
             System.out.println("Transferencia finalizada.");
 
